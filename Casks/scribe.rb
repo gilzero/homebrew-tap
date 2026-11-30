@@ -4,7 +4,7 @@ cask "scribe" do
 
   url "https://scribe-updates.weiming.ai/v1/releases/#{version}/download"
   name "Scribe"
-  desc "Local-first macOS voice dictation and meeting notes app"
+  desc "Local-first voice dictation and meeting notes app"
   homepage "https://scribe-updates.weiming.ai/"
 
   livecheck do
@@ -15,7 +15,7 @@ cask "scribe" do
   end
 
   auto_updates true
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Scribe.app"
   binary "#{appdir}/Scribe.app/Contents/Helpers/scribe"
